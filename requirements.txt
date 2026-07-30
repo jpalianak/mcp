@@ -1,0 +1,6 @@
+mcp<2  # langchain-mcp-adapters todavía no soporta el breaking change de mcp 2.0.0
+langchain-mcp-adapters
+langgraph
+langchain
+langchain-anthropic
+python-dotenv
